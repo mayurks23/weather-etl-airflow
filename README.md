@@ -21,10 +21,10 @@ Weather API → Airflow DAG → PostgreSQL
 
 ![Postgres Data](screenshots/postgres-data.png)
 
-## Docker Running
+## <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/e51dded6-8985-4376-91b8-89ef127452c2" /> Docker Running 
+![Docker Running](screenshots/docker-running.png)
 
-## <img width="14" height="14" alt="image" src="https://github.com/user-attachments/assets/e51dded6-8985-4376-91b8-89ef127452c2" /> Tech Stack
-![Docker Running](screenshots/postgres-data.png)
+## Tech Stack
 
 - Apache Airflow
 - Astro Runtime
