@@ -13,7 +13,18 @@ This project demonstrates an end-to-end ETL pipeline built using:
 Extract → Transform → Load  
 Weather API → Airflow DAG → PostgreSQL
 
-## 🛠️ Tech Stack
+## 📊 Airflow DAG
+
+![DAG Graph](screenshots/dag-run-nodes.png)
+
+## 🗄 PostgreSQL Output
+
+![Postgres Data](screenshots/postgres-data.png)
+
+## Docker Running
+
+## <img width="14" height="14" alt="image" src="https://github.com/user-attachments/assets/e51dded6-8985-4376-91b8-89ef127452c2" /> Tech Stack
+![Docker Running](screenshots/postgres-data.png)
 
 - Apache Airflow
 - Astro Runtime
